@@ -38,4 +38,5 @@ def hello_world():
 # Endpoint GET "/figurinhas" que retorna a lista completa de figurinhas
 @app.get("/figurinhas")
 def listar_figurinhas():
+    # Retorna a lista de figurinhas cadastradas
     return figurinhas
